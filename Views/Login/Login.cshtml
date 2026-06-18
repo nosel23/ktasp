@@ -1,0 +1,22 @@
+﻿
+@{
+    ViewBag.Title = "Login";
+}
+
+<h2>Login</h2>
+
+@using (Html.BeginForm())
+{
+    <div class="my-3">
+        <label for="username" class="form-label">Ten dang nhap</label>
+        <input type="text" name="username" class="form-control" placeholder="admin" />
+    </div>
+    <div class="my-3">
+        <label for="password" class="form-label">Mat khau</label>
+        <input type="password" name="password" class="form-control" placeholder="123" />
+    </div>
+    <div class="my-3">
+        <button type="submit" class="btn btn-primary">Dang nhap</button>
+    </div>
+}
+<div class="text-danger">@ViewBag.msg</div>
